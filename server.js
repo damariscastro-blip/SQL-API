@@ -6,8 +6,8 @@ const app = express();
 app.use(cors());
 
 const config = {
-    user: "TU_USUARIO",
-    password: "TU_PASSWORD",
+    user: "damaris_castro",
+    password: "b7X@4Zt#$4}6",
     server: "ccdcslq01.database.windows.net",
     database: "WFDB",
     options: {
